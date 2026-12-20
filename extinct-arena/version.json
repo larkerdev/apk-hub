@@ -1,13 +1,23 @@
 {
   "game": "灭绝动物大乱斗",
   "gameSlug": "extinct-arena",
-  "versionName": "0.4.4",
-  "versionCode": 0,
-  "page": "0.23",
+  "latest": "0.4.4",
+  "page": "0.24",
+  "checkedAt": "2026-12-20",
   "size": 111081,
   "sha256": "671f6c6b08d07a98ccc0a5e1c0435c40ebff38c0b2d9f041f07fba70a379a3b3",
-  "publishedAt": "2026-12-20",
-  "file": "灭绝动物同步服务器-v0.4.4.apk",
-  "apkUrl": "https://github.com/larkerdev/apk-hub/raw/main/extinct-arena/apk/灭绝动物同步服务器-v0.4.4.apk",
-  "manifestUrl": "https://raw.githubusercontent.com/larkerdev/apk-hub/main/extinct-arena/version.json"
+  "filePattern": "灭绝动物同步服务器-v{version}.apk",
+  "notes": [
+    "修复与体验优化"
+  ],
+  "history": [
+    {
+      "version": "0.4.4",
+      "date": "2026-12-20",
+      "page": "0.24",
+      "notes": [
+        "修复与体验优化"
+      ]
+    }
+  ]
 }
